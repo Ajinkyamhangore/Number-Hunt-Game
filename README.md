@@ -1,3 +1,6 @@
+## Demo:-
+https://github.com/Ajinkyamhangore/Number-Hunt-Game/releases/download/v1.0/Screen.Recording.2026-12-06.002110.mp4
+
 Number-Hunt-Game/
 │
 ├── main.c
