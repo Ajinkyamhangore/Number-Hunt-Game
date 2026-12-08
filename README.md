@@ -18,4 +18,6 @@ Number-Hunt-Game/
 - Started learning C. Accidentally became a game developer.
 - My code has difficulty levels. So does my C programming journey.
 
+
 ## My preferred caption: "No graphics. No game engine. Just pure C and curiosity." ##
+
